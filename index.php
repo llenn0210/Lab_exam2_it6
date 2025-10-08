@@ -46,11 +46,11 @@ $students = $stmt->fetchAll(PDO::FETCH_ASSOC);
                 <td><?= htmlspecialchars($s['email']) ?></td>
                 <td><?= htmlspecialchars($s['course_name'] ?? 'Not Enrolled') ?></td>
                 <td>
-                    <a href="edit_student.php?id=<?= $s['student_id'] ?>" class="btn btn-sm btn-warning">✏️ Edit</a>
-                    <a href="delete_student.php?id=<?= $s['student_id'] ?>" 
+                    <a href="update.php?id=<?= $s['student_id'] ?>" class="btn btn-sm btn-warning">Edit</a>
+                    <a href="delete.php?id=<?= $s['student_id'] ?>" 
                        class="btn btn-sm btn-danger"
                        onclick="return confirm('Are you sure you want to delete this student?');">
-                       🗑️ Delete
+                       Delete
                     </a>
                 </td>
             </tr>

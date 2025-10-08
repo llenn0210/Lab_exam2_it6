@@ -10,7 +10,7 @@ include 'database.php';
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body class="container mt-4">
-    <h1 class="mb-4">📚 Course List</h1>
+    <h1 class="mb-4">Course List</h1>
 
     <a href="addcourse.php" class="btn btn-success mb-3"> Add New Course</a>
     <a href="index.php" class="btn btn-secondary mb-3">Back to Students</a>
@@ -40,8 +40,8 @@ include 'database.php';
                             <td><?= htmlspecialchars($course['course_name']) ?></td>
                             <td><?= htmlspecialchars($course['description']) ?></td>
                             <td>
-                                <a href="edit_course.php?id=<?= $course['course_id'] ?>" class="btn btn-warning btn-sm">Edit</a>
-                                <a href="delete_course.php?id=<?= $course['course_id'] ?>" class="btn btn-danger btn-sm" onclick="return confirm('Are you sure you want to delete this course?')">Delete</a>
+                                <a href="updatecourse.php?id=<?= $course['course_id'] ?>" class="btn btn-warning btn-sm">Edit</a>
+                                <a href="deletecourse.php?id=<?= $course['course_id'] ?>" class="btn btn-danger btn-sm" onclick="return confirm('Are you sure you want to delete this course?')">Delete</a>
                             </td>
                         </tr>
                     <?php endwhile;

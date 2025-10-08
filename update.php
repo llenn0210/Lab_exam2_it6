@@ -1,5 +1,5 @@
 <?php
-include 'Student.php'; // must define $conn (PDO connection)
+include 'database.php'; // must define $conn (PDO connection)
 
 // ✅ Get the student to edit
 if (!isset($_GET['id'])) {
